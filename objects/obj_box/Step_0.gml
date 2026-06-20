@@ -1,5 +1,6 @@
-if (col_result > 0) {
-    image_alpha = 0.5;
+if (collided) {
+    var after = instance_create_layer(x, y, layer, obj_boxafterimage);
+    after.w = sprite_width;
+    after.h = sprite_height;
+    collided = false;
 }
-
-image_alpha = clamp(image_alpha + (1 / fps), 0.0, 1.0);

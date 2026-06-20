@@ -1,1 +1,1 @@
-col_result = 0;
+collided = false;
